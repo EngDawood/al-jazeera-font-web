@@ -36,6 +36,10 @@
     .preview{font-size:48px;line-height:1.5;padding:24px 0;word-break:break-word}
     code,pre{font-family:ui-monospace,monospace;direction:ltr;text-align:left}
     pre{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:20px;overflow-x:auto;font-size:.85rem;line-height:1.6}
+    .dl{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+    .dl a{display:inline-block;padding:10px 20px;border:1px solid var(--border);border-radius:10px;background:var(--surface);color:var(--text);text-decoration:none;font-size:.95rem}
+    .dl a.primary{background:var(--accent);border-color:var(--accent);color:#1c1913;font-weight:700}
+    .note{color:var(--text-2);font-size:.85rem;margin-top:14px}
     footer{padding:32px 24px;text-align:center;color:var(--text-2);font-size:.9rem}
     footer a{color:var(--accent);text-decoration:none}
   </style>
@@ -43,7 +47,7 @@
 <body>
   <nav>
     <a class="brand" href="#">خط <span>الجزيرة</span> للويب</a>
-    <a href="https://www.npmjs.com/package/@dawod/al-jazeera-font-web">npm ↗</a>
+    <span><a href="#download">تحميل TTF</a> &nbsp;·&nbsp; <a href="https://www.npmjs.com/package/@dawod/al-jazeera-font-web">npm ↗</a></span>
   </nav>
   <main>
     <div class="hero">
@@ -67,6 +71,17 @@
       <label style="color:var(--text-2);font-size:.9rem">الوزن</label>
       <input type="range" id="weight" min="0" max="2" step="1" value="1">
       <div class="preview w400" id="preview">اكتب هنا لتجربة خط الجزيرة</div>
+    </section>
+
+    <section id="download">
+      <h2>تحميل للويندوز والماك (TTF)</h2>
+      <div class="dl">
+        <a class="primary" href="./downloads/al-jazeera-font-ttf.zip" download>تحميل الأوزان الثلاثة (ZIP)</a>
+        <a href="./downloads/al-jazeera-Light.ttf" download>Light</a>
+        <a href="./downloads/al-jazeera-Regular.ttf" download>Regular</a>
+        <a href="./downloads/al-jazeera-Bold.ttf" download>Bold</a>
+      </div>
+      <p class="note">للتثبيت على ويندوز: كليك يمين على الملف ثم Install. الخط محمي بحقوق Tarek Atrissi Design وترخيصه يقيّد التعديل وإعادة التوزيع، فالتحميل للاستخدام الشخصي فقط — انظر <a href="./NOTICE.md" style="color:var(--accent)">NOTICE</a>.</p>
     </section>
 
     <section>
