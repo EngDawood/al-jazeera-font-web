@@ -4,7 +4,7 @@
 
 A community-maintained web package for the Al Jazeera Arabic font — one family, three weights. Drop a single `<link>` or CSS import into your project and start using the font immediately. Unlike a CDN-only wrapper, the font files **are** bundled in the npm package: the CSS uses relative URLs, so the same stylesheet works from npm, unpkg, jsDelivr (npm or GitHub) and your own hosting.
 
-> The Al Jazeera font is designed and owned by **Tarek Atrissi Design** as an exclusive custom font for the Al Jazeera Network. See [NOTICE.md](./NOTICE.md) for the full license text embedded in the font files. This is a community package that provides a convenient CSS wrapper for web usage, modelled on [@dawod/thmanyah-font-web](https://www.npmjs.com/package/@dawod/thmanyah-font-web).
+> The Al Jazeera font is designed and owned by **Tarek Atrissi Design** for the Al Jazeera Network — see [NOTICE.md](./NOTICE.md) for the full license text. This is a community package that provides a convenient CSS wrapper for web usage, modelled on [@dawod/thmanyah-font-web](https://www.npmjs.com/package/@dawod/thmanyah-font-web).
 
 ---
 
@@ -95,7 +95,7 @@ h1 {
 
 ## License
 
-The font is © Tarek Atrissi Design — an exclusive font for the Al Jazeera Network, usable and distributable only with written approval. Full text in [NOTICE.md](./NOTICE.md). The packaging code in this repository (CSS, docs, demo) is maintained by [@engdawood](https://github.com/engdawood) and may be reused freely.
+The font is © Tarek Atrissi Design, designed for the Al Jazeera Network; its use and distribution are subject to the license terms in [NOTICE.md](./NOTICE.md), including written approval. The packaging code in this repository (CSS, docs, demo) is maintained by [@engdawood](https://github.com/engdawood) and may be reused freely.
 
 ## Acknowledgements
 

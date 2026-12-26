@@ -44,6 +44,6 @@ Utility classes: `.font-al-jazeera`, `.font-weight-light` (300), `.font-weight-r
 2. Computed `font-family` is `"Al Jazeera"`, not the fallback.
 3. Switching 300 → 700 visibly changes rendering; if not, a `@font-face` block is missing.
 
-## License warning
+## License note
 
-The font is © Tarek Atrissi Design, exclusive to Al Jazeera Network, distribution only with written approval — see the package's NOTICE.md before redistributing the font files.
+The font is © Tarek Atrissi Design, designed for the Al Jazeera Network; distribution is subject to the terms in the package's NOTICE.md, including written approval.
