@@ -38,12 +38,3 @@ Utility classes: `.font-al-jazeera`, `.font-weight-light` (300), `.font-weight-r
 - Set `lang="ar"` and `dir="rtl"` for Arabic content.
 - The CSS already sets `font-display: swap` and Arabic + Latin `unicode-range`.
 
-## Verify
-
-1. DevTools → Network → filter `woff2`: requests return 200.
-2. Computed `font-family` is `"Al Jazeera"`, not the fallback.
-3. Switching 300 → 700 visibly changes rendering; if not, a `@font-face` block is missing.
-
-## License warning
-
-The font is © Tarek Atrissi Design, exclusive to Al Jazeera Network, distribution only with written approval — see the package's NOTICE.md before redistributing the font files.
